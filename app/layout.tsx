@@ -3,6 +3,7 @@ import { Oswald, Poppins } from "next/font/google";
 import "./globals.css";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import Footer from "@/components/Footer";
+import { BarraNavidad, NieveSutil } from "@/components/NavidadOverlay";
 
 const oswald = Oswald({ subsets: ["latin"], variable: "--font-oswald" });
 const poppins = Poppins({
@@ -77,19 +78,19 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ClothingStore",
-  "name": "INVICTO Indumentaria Deportiva",
-  "image": "https://invicto-indumentaria.ar/images/logooficial.png",
-  "url": "https://invicto-indumentaria.ar",
-  "description":
+  name: "INVICTO Indumentaria Deportiva",
+  image: "https://invicto-indumentaria.ar/images/logooficial.png",
+  url: "https://invicto-indumentaria.ar",
+  description:
     "Fábrica de indumentaria deportiva personalizada y sublimada de alto rendimiento. Configurador 3D para clubes.",
-  "address": {
+  address: {
     "@type": "PostalAddress",
-    "addressLocality": "Rafaela",
-    "addressRegion": "Santa Fe",
-    "addressCountry": "AR",
+    addressLocality: "Rafaela",
+    addressRegion: "Santa Fe",
+    addressCountry: "AR",
   },
-  "areaServed": "AR",
-  "priceRange": "$$",
+  areaServed: "AR",
+  priceRange: "$$",
 };
 
 export default function RootLayout({
@@ -110,7 +111,11 @@ export default function RootLayout({
           }}
         />
 
-        <div className="flex-grow">{children}</div>
+        {/* Toque navideño (borrar estas 2 líneas en enero) */}
+        <BarraNavidad />
+        <NieveSutil />
+
+        <div className="flex-grow relative">{children}</div>
 
         <Footer />
         <WhatsAppButton />

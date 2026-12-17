@@ -6,32 +6,69 @@ import { Search, User, ShoppingCart } from "lucide-react";
 
 export default function Navbar() {
   return (
-    // Forzamos una altura limpia con h-20 para asegurar que el nav nunca cambie de tamaño
     <nav className="bg-invicto-dark text-white px-6 md:px-12 flex items-center justify-between relative z-40 border-b-2 border-black shadow-md h-20">
       
-      {/* --- LOGO OFICIAL INVICTO (ESTILO FLOTANTE DESBORDADO) --- */}
-      <div className="flex items-center">
-        <Link href="/" className="flex items-center group relative h-20">
-          
-          {/* Contenedor del logo: w-28 h-28 o w-32 h-32 en pc */}
-          {/* El uso de absolute, top-1/2 y -translate-y-1/2 evita que deforme la barra */}
-          <div className="absolute left-0 top-1/2 -translate-y-1/2 w-28 h-28 md:w-32 md:h-32 transition-transform duration-300 group-hover:scale-105 filter drop-shadow-[0_8px_16px_rgba(0,0,0,0.5)] z-50">
-            <Image 
-              src="/images/logooficial.png" 
-              alt="Logo Invicto Oficial"
-              fill
-              className="object-contain"
-              priority
-            />
-          </div>
+      {/* LOGO OFICIAL + LUCECITAS NAVIDEÑAS */}
+      <Link
+        href="/"
+        className="relative flex items-center h-16 w-32 md:w-36 shrink-0 group"
+      >
+        <Image
+          src="/images/logooficial.png"
+          alt="Logo Invicto Oficial"
+          fill
+          className="object-contain object-left transition-transform duration-300 group-hover:scale-105"
+          priority
+        />
 
-          {/* ESPACIADOR INVISIBLE */}
-          <div className="w-24 md:w-28 h-full pointer-events-none"></div>
-          
-        </Link>
-      </div>
+        {/* Guirnalda sutil sobre el logo (borrar en enero) */}
+        <svg
+          viewBox="0 0 140 34"
+          aria-hidden="true"
+          className="absolute -top-1 -left-1 w-[106%] h-auto pointer-events-none z-10 overflow-visible"
+        >
+          {/* Cable fino */}
+          <path
+            d="M 4 14 Q 38 2, 70 11 T 136 10"
+            fill="none"
+            stroke="#52525B"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+          />
 
-      {/* Enlaces centrales actualizados */}
+          {/* Focos con halo de brillo */}
+          {[
+            { cx: 16, cy: 10, color: "#FDE047", delay: "0s" },
+            { cx: 38, cy: 7, color: "#FF2BD6", delay: "0.4s" },
+            { cx: 60, cy: 10, color: "#FFFFFF", delay: "0.8s" },
+            { cx: 84, cy: 13, color: "#FDE047", delay: "0.2s" },
+            { cx: 106, cy: 14, color: "#FF2BD6", delay: "0.6s" },
+            { cx: 126, cy: 11, color: "#FFFFFF", delay: "1s" },
+          ].map((luz, i) => (
+            <g key={i}>
+              <circle
+                cx={luz.cx}
+                cy={luz.cy + 4}
+                r="6.5"
+                fill={luz.color}
+                opacity="0.35"
+                className="animate-pulse"
+                style={{ animationDelay: luz.delay }}
+              />
+              <circle
+                cx={luz.cx}
+                cy={luz.cy + 4}
+                r="2.8"
+                fill={luz.color}
+                className="animate-pulse"
+                style={{ animationDelay: luz.delay }}
+              />
+            </g>
+          ))}
+        </svg>
+      </Link>
+
+      {/* Enlaces centrales */}
       <div className="hidden md:flex items-center gap-8 font-poppins text-sm font-semibold uppercase tracking-wide">
         <Link href="/catalogo" className="hover:text-invicto-magenta transition-colors">
           Catálogo
@@ -47,8 +84,8 @@ export default function Navbar() {
         </Link>
       </div>
 
-      {/* Iconos de acción derecha (Búsqueda, Usuario, Carrito) */}
-      <div className="flex items-center gap-6">
+      {/* Iconos de acción derecha */}
+      <div className="flex items-center gap-6 shrink-0">
         <button className="hover:text-invicto-magenta transition-colors cursor-pointer" aria-label="Buscar">
           <Search size={20} />
         </button>
