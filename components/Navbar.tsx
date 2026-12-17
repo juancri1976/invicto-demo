@@ -40,10 +40,10 @@ export default function Navbar() {
           {[
             { cx: 16, cy: 10, color: "#FDE047", delay: "0s" },
             { cx: 38, cy: 7, color: "#FF2BD6", delay: "0.4s" },
-            { cx: 60, cy: 10, color: "#FFFFFF", delay: "0.8s" },
+            { cx: 60, cy: 10, color: "#0a9416", delay: "0.8s" },
             { cx: 84, cy: 13, color: "#FDE047", delay: "0.2s" },
             { cx: 106, cy: 14, color: "#FF2BD6", delay: "0.6s" },
-            { cx: 126, cy: 11, color: "#FFFFFF", delay: "1s" },
+            { cx: 126, cy: 11, color: "#5fabc9", delay: "1s" },
           ].map((luz, i) => (
             <g key={i}>
               <circle
