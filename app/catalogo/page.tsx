@@ -47,7 +47,7 @@ export default function Catalogo() {
             Arsenal Deportivo
           </h1>
           <p className="text-gray-400 font-poppins max-w-2xl mx-auto">
-            Indumentaria de alto rendimiento fabricada para soportar las máximas exigencias. Explora nuestra línea completa de productos personalizados.
+            Fabricamos equipamiento deportivo sublimado de alto rendimiento para todas las disciplinas: camisetas y conjuntos de <strong className="text-gray-200 font-medium">fútbol, básquet, vóley, hockey, entrenamiento y streetwear</strong>. Personalización completa con escudos, nombres, números y sponsors, sin mínimos de reposición.
           </p>
         </div>
       </header>

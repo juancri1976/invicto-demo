@@ -36,7 +36,7 @@ export default function Home() {
 
   const contactarTemporada2027 = () => {
     cerrarPromo();
-    const numeroDeVentas = "5493492628261"; // <-- REEMPLAZÁ CON TU WHATSAPP
+    const numeroDeVentas = "5493492628261";
     const texto = encodeURIComponent(
       "¡Hola Invicto! Vi el aviso de TEMPORADA 2027 en la web y quiero consultar presupuesto para mi club."
     );

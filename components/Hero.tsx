@@ -106,8 +106,7 @@ export default function Hero() {
 
           {/* Subtítulo */}
           <p className="font-poppins text-gray-400 text-base md:text-lg max-w-xl mb-10 leading-relaxed font-normal drop-shadow-md cursor-default">
-            Somos una marca líder en Rafaela y la región, nos dedicamos a la fabricación de indumentaria deportiva. 
-            Tu equipo, tu camiseta, tu diseño. Diseña en tiempo real con calidad profesional certificada.
+            INVICTO, fabrica indumentaria deportiva personalizada para clubes, equipos y organizaciones. Diseñamos camisetas de fútbol, básquet, vóley y hockey mediante sublimación, con tecnología de diseño 3D y envíos a toda Argentina.
           </p>
 
           {/* Botones de Acción */}

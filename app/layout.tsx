@@ -15,8 +15,8 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   metadataBase: new URL("https://invicto-indumentaria.ar"),
   title: {
-    default: "INVICTO | Indumentaria Deportiva Personalizada & Configurador 3D",
-    template: "%s | INVICTO Indumentaria",
+    default: "INVICTO | Fabricación de Indumentaria Deportiva Personalizada",
+    template: "%s | INVICTO",
   },
   description:
     "Fábrica de indumentaria deportiva de alto rendimiento en Rafaela, Santa Fe. Diseñá las camisetas de fútbol, básquet y vóley de tu club en nuestro Laboratorio 3D. Envíos a todo el país y reposición sin mínimos.",
@@ -24,6 +24,10 @@ export const metadata: Metadata = {
     "camisetas deportivas personalizadas",
     "indumentaria deportiva sublimada",
     "camisetas de futbol personalizadas",
+    "camisetas de hockey personalizadas",
+    "camisetas de voley personalizadas",
+    "camisetas de basquet personalizadas",
+    "camisetas de entrenamiento",
     "configurador 3d camisetas",
     "ropa deportiva para clubes",
     "conjuntos deportivos",
