@@ -1,18 +1,48 @@
 "use client";
 
+import { useState, useEffect } from "react";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero"; 
 import Link from "next/link";
-import Image from "next/image"; 
+import Image from "next/image";
 import { 
   ShieldCheck, 
   Zap, 
   Layers, 
   Trophy, 
-  Star
+  Star,
+  X,
+  MessageCircle
 } from "lucide-react";
 
 export default function Home() {
+  const [mostrarPromo, setMostrarPromo] = useState(false);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      const yaVioPromo = sessionStorage.getItem("promoTemporada2027Vista");
+      if (!yaVioPromo) {
+        setMostrarPromo(true);
+      }
+    }, 1500);
+
+    return () => clearTimeout(timer);
+  }, []);
+
+  const cerrarPromo = () => {
+    setMostrarPromo(false);
+    sessionStorage.setItem("promoTemporada2027Vista", "true");
+  };
+
+  const contactarTemporada2027 = () => {
+    cerrarPromo();
+    const numeroDeVentas = "5493492628261"; // <-- REEMPLAZÁ CON TU WHATSAPP
+    const texto = encodeURIComponent(
+      "¡Hola Invicto! Vi el aviso de TEMPORADA 2027 en la web y quiero consultar presupuesto para mi club."
+    );
+    window.open(`https://wa.me/${numeroDeVentas}?text=${texto}`, "_blank");
+  };
+
   const clubesreales = [
     { nombre: "Club Atlético Brown ", liga: "San Vicente", imagen: "/images/brown.png" },
     { nombre: "Club Peñarol ", liga: "Rafaela", imagen: "/images/pena.jpg" },
@@ -26,6 +56,49 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-invicto-light text-invicto-dark font-poppins relative">
       <Navbar />
+
+      {/* --- MODAL TEMPORADA 2027 --- */}
+      {mostrarPromo && (
+        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm animate-in fade-in duration-300">
+          <div className="relative w-full max-w-md bg-[#0A0A0A] rounded-2xl overflow-hidden border border-teal-400/35 shadow-[0_0_50px_rgba(45,212,191,0.25)] animate-in zoom-in-95 duration-300">
+            
+            {/* Botón Cerrar */}
+            <button
+              onClick={cerrarPromo}
+              className="absolute top-3 right-3 z-20 bg-black/70 hover:bg-teal-400 hover:text-black text-white p-2 rounded-full backdrop-blur-md transition-colors shadow-lg cursor-pointer"
+              aria-label="Cerrar promoción"
+            >
+              <X size={20} />
+            </button>
+
+            {/* Imagen clickeable que lleva a /promo */}
+            <Link
+              href="/promo"
+              onClick={cerrarPromo}
+              className="block relative w-full aspect-[4/5] group bg-black"
+            >
+              <Image
+                src="/images/2027.png"
+                alt="Temporada 2027 - Invicto Indumentaria"
+                fill
+                className="object-cover transition-transform duration-700 group-hover:scale-[1.02]"
+                priority
+              />
+            </Link>
+
+            {/* Barra inferior con botón directo de WhatsApp */}
+            <div className="p-4 bg-[#0A0A0A] border-t border-white/10">
+              <button
+                onClick={contactarTemporada2027}
+                className="w-full bg-teal-400 hover:bg-teal-300 text-black font-oswald font-bold text-lg py-3.5 rounded-xl transition-all flex items-center justify-center gap-2 uppercase cursor-pointer shadow-[0_0_20px_rgba(45,212,191,0.3)]"
+              >
+                <MessageCircle size={20} />
+                Consultar por WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* 1. HERO SECTION DINÁMICO */}
       <Hero />
