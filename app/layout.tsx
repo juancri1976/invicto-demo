@@ -3,7 +3,7 @@ import { Oswald, Poppins } from "next/font/google";
 import "./globals.css";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import Footer from "@/components/Footer";
-import { BarraNavidad, NieveSutil } from "@/components/NavidadOverlay";
+import { BarraNavidad } from "@/components/NavidadOverlay";
 
 const oswald = Oswald({ subsets: ["latin"], variable: "--font-oswald" });
 const poppins = Poppins({
@@ -117,8 +117,7 @@ export default function RootLayout({
 
         {/* Toque navideño (borrar estas 2 líneas en enero) */}
         <BarraNavidad />
-        <NieveSutil />
-
+        
         <div className="flex-grow relative">{children}</div>
 
         <Footer />

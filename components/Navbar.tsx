@@ -79,6 +79,9 @@ export default function Navbar() {
         <Link href="/tu-tienda" className="hover:text-invicto-magenta transition-colors">
           Tu Tienda
         </Link>
+        <Link href="/futbol" className="hover:text-invicto-magenta transition-colors">
+          Fútbol
+        </Link>
         <Link href="/hockey" className="hover:text-invicto-magenta transition-colors">
           Hockey
         </Link>
