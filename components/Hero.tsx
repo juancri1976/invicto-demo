@@ -106,7 +106,7 @@ export default function Hero() {
 
           {/* Subtítulo */}
           <p className="font-poppins text-gray-400 text-base md:text-lg max-w-xl mb-10 leading-relaxed font-normal drop-shadow-md cursor-default">
-            INVICTO, fabrica indumentaria deportiva personalizada para clubes, equipos y organizaciones. Diseñamos camisetas de fútbol, básquet, vóley y hockey mediante sublimación, con tecnología de diseño 3D y envíos a toda Argentina.
+            Fabricamos indumentaria deportiva personalizada para clubes, equipos y organizaciones. Diseñamos camisetas de fútbol, básquet, vóley y hockey mediante sublimación, con tecnología de diseño 3D y envíos a toda Argentina.
           </p>
 
           {/* Botones de Acción */}

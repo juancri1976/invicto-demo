@@ -115,36 +115,63 @@ export default function Home() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-          <div className="bg-white p-6 rounded-2xl shadow-md border border-gray-100 text-center md:text-left">
-            <div className="w-12 h-12 bg-gray-900 rounded-xl flex items-center justify-center text-white mb-4 mx-auto md:mx-0">
+          {/* Tarjeta 1 */}
+          <div className="group relative overflow-hidden bg-gradient-to-br from-white via-white to-sky-50/70 p-6 pt-7 rounded-2xl shadow-md border border-sky-100 hover:border-cyan-400/60 hover:shadow-xl hover:shadow-cyan-500/15 hover:-translate-y-1 transition-all duration-300 text-center md:text-left">
+            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-sky-400 via-cyan-400 to-blue-600" />
+            <div className="w-12 h-12 bg-gradient-to-br from-sky-400 via-cyan-500 to-blue-600 rounded-xl flex items-center justify-center text-white mb-4 mx-auto md:mx-0 shadow-md shadow-cyan-500/30 group-hover:scale-105 transition-transform duration-300">
               <Layers size={24} />
             </div>
-            <h3 className="font-oswald text-xl font-bold uppercase mb-2">Diseño Sublimado</h3>
-            <p className="text-gray-500 text-sm">Tramas integradas al tejido que jamás se borran, agrietan ni pierden el brillo original.</p>
+            <h3 className="font-oswald text-xl font-bold uppercase mb-2 text-invicto-dark group-hover:text-sky-700 transition-colors">
+              Diseño Sublimado
+            </h3>
+            <p className="text-gray-500 text-sm">
+              Tramas integradas al tejido que jamás se borran, agrietan ni pierden el brillo original.
+            </p>
           </div>
 
-          <div className="bg-white p-6 rounded-2xl shadow-md border border-gray-100 text-center md:text-left">
-            <div className="w-12 h-12 bg-gray-900 rounded-xl flex items-center justify-center text-white mb-4 mx-auto md:mx-0">
+          {/* Tarjeta 2 */}
+          <div className="group relative overflow-hidden bg-gradient-to-br from-white via-white to-sky-50/70 p-6 pt-7 rounded-2xl shadow-md border border-sky-100 hover:border-cyan-400/60 hover:shadow-xl hover:shadow-cyan-500/15 hover:-translate-y-1 transition-all duration-300 text-center md:text-left">
+            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-sky-400 via-cyan-400 to-blue-600" />
+            <div className="w-12 h-12 bg-gradient-to-br from-sky-400 via-cyan-500 to-blue-600 rounded-xl flex items-center justify-center text-white mb-4 mx-auto md:mx-0 shadow-md shadow-cyan-500/30 group-hover:scale-105 transition-transform duration-300">
               <Zap size={24} />
             </div>
-            <h3 className="font-oswald text-xl font-bold uppercase mb-2">Sin Mínimos</h3>
-            <p className="text-gray-700 text-sm font-semibold">¿Te falta uno para el banco? <span className="text-gray-500 font-normal">Pedí desde 1 sola prenda de reposición con el mismo diseño.</span></p>
+            <h3 className="font-oswald text-xl font-bold uppercase mb-2 text-invicto-dark group-hover:text-sky-700 transition-colors">
+              Sin Mínimos
+            </h3>
+            <p className="text-gray-700 text-sm font-semibold">
+              ¿Te falta uno para el banco?{" "}
+              <span className="text-gray-500 font-normal">
+                Pedí desde 1 sola prenda de reposición con el mismo diseño.
+              </span>
+            </p>
           </div>
 
-          <div className="bg-white p-6 rounded-2xl shadow-md border border-gray-100 text-center md:text-left">
-            <div className="w-12 h-12 bg-gray-900 rounded-xl flex items-center justify-center text-white mb-4 mx-auto md:mx-0">
+          {/* Tarjeta 3 */}
+          <div className="group relative overflow-hidden bg-gradient-to-br from-white via-white to-sky-50/70 p-6 pt-7 rounded-2xl shadow-md border border-sky-100 hover:border-cyan-400/60 hover:shadow-xl hover:shadow-cyan-500/15 hover:-translate-y-1 transition-all duration-300 text-center md:text-left">
+            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-sky-400 via-cyan-400 to-blue-600" />
+            <div className="w-12 h-12 bg-gradient-to-br from-sky-400 via-cyan-500 to-blue-600 rounded-xl flex items-center justify-center text-white mb-4 mx-auto md:mx-0 shadow-md shadow-cyan-500/30 group-hover:scale-105 transition-transform duration-300">
               <ShieldCheck size={24} />
             </div>
-            <h3 className="font-oswald text-xl font-bold uppercase mb-2">Telas Dry-Fit</h3>
-            <p className="text-gray-500 text-sm">Poliéster tecnológico de alta respirabilidad con micro-perforaciones para máxima exigencia física.</p>
+            <h3 className="font-oswald text-xl font-bold uppercase mb-2 text-invicto-dark group-hover:text-sky-700 transition-colors">
+              Telas Dry-Fit
+            </h3>
+            <p className="text-gray-500 text-sm">
+              Poliéster tecnológico de alta respirabilidad con micro-perforaciones para máxima exigencia física.
+            </p>
           </div>
 
-          <div className="bg-white p-6 rounded-2xl shadow-md border border-gray-100 text-center md:text-left">
-            <div className="w-12 h-12 bg-gray-900 rounded-xl flex items-center justify-center text-white mb-4 mx-auto md:mx-0">
+          {/* Tarjeta 4 */}
+          <div className="group relative overflow-hidden bg-gradient-to-br from-white via-white to-sky-50/70 p-6 pt-7 rounded-2xl shadow-md border border-sky-100 hover:border-cyan-400/60 hover:shadow-xl hover:shadow-cyan-500/15 hover:-translate-y-1 transition-all duration-300 text-center md:text-left">
+            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-sky-400 via-cyan-400 to-blue-600" />
+            <div className="w-12 h-12 bg-gradient-to-br from-sky-400 via-cyan-500 to-blue-600 rounded-xl flex items-center justify-center text-white mb-4 mx-auto md:mx-0 shadow-md shadow-cyan-500/30 group-hover:scale-105 transition-transform duration-300">
               <Trophy size={24} />
             </div>
-            <h3 className="font-oswald text-xl font-bold uppercase mb-2">Carga Express</h3>
-            <p className="text-gray-500 text-sm">Subí tus sponsors y cargá el talle y número de todo tu plantel en un par de clics.</p>
+            <h3 className="font-oswald text-xl font-bold uppercase mb-2 text-invicto-dark group-hover:text-sky-700 transition-colors">
+              Carga Express
+            </h3>
+            <p className="text-gray-500 text-sm">
+              Subí tus sponsors y cargá el talle y número de todo tu plantel en un par de clics.
+            </p>
           </div>
         </div>
       </section>
